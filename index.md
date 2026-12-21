@@ -37,7 +37,7 @@ I also take photographs from time to time.
      -------------- -->
 @@col-12,col-lg-8,news
 <!--\sectionheading{"News", class="col-md-12"} -->
-{{recentnews 3}}
+{{recentnews 5}}
 @@
 
 <!-- Photo -->
