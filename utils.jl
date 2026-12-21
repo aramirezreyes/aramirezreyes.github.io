@@ -266,7 +266,7 @@ function show_news(news;)
                  <div class="article-metadata"><span class="article-date">$date </span>
                  </td>
                  <td>
-                    <p>
+                    <p style="margin-bottom:0.2rem">
                     <a class="institution">$title</a>
                 """)
         if !isnothing(summary_url)
