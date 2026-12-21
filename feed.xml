@@ -13,7 +13,7 @@
     </title>
     <link> https://aramirezreyes.github.io/ </link>
     <description>
-      <![CDATA[  Personal website of Argel Ramíirez Reyes  ]]>
+      <![CDATA[  Personal website of Argel Ramírez Reyes  ]]>
     </description>
     <atom:link
       href="https://aramirezreyes.github.io/feed.xml"
@@ -30,6 +30,25 @@
   <description>
     <![CDATA[  Los chatbots vienen por todo lo que me hace feliz  ]]>
   </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<p>Esta es una opinión pesimista.</p>
+<p>El dos mil veintiseis me ha servido para recordar que el valor de muchas actividades no está en el resultado final, sino en el camino que recorremos hasta lograrlo. Hablo de cosas como el quehacer científico, las matemáticas, la programación de software &#40;en particular software libre&#41;, la creación de textos,  el estudio en una institución universitaria y la creación de arte. Pienso en estas en particular porque son algunas de las cosas que personalmente disfruto y también porque este año el avance de los chatbots impulsados por inteligencia artificial &#40;LLMs&#41; las ha puesto bajo ataque. El ataque se refuerza por la presiones e incentivos perversos que ya existen en la sociedad.</p>
+<p>Tan solo un par de años atrás, grandes compañías alimentadas por capital especulativo nos prometieron tecnología para automatizar las partes mecánicas de nuestro trabajo, permitiéndonos enfocarnos en lo importante. En su lugar, tenemos una herramienta que viene a tomar nuestros procesos creativos y las partes intelectualmente estimulantes de nuestros trabajos y nuestros pasatiempos y que, de paso, está erosionando la confianza que tenemos entre pares.</p>
+<p>Escribir una columna o un reporte, diseñar gráficos, crear un algoritmo e implementarlo escribiendo un programa de computadora, hacer matemáticas, aprender de otros humanos, revisar un texto, leer un artículo, encontrar la solución a un problema o componer una canción. Si usted tiene acceso a un la IA, sabe que su chatbot de confianza ofrece hacer todo esto por nosotros. Uno no tiene más que dar la instrucción y consumir el producto. Es muy fácil dejarse llevar por lo impresionante de esta herramienta y olvidar que dar instrucciones no es lo mismo que implementarlas: Todo empieza con una interacción en la que uno se da cuenta de lo capaces que son los chatbots &#40;por supuesto que esta interacción es impresionante. ¡Los LLMs son una creación que maravilla&#33;&#41;. Luego, uno comienza a utilizarlas para proyectos cada vez más complejos. Finalmente, llega la realización de que cada vez, las contribuciones del chatbot son más y las propias son menos.</p>
+<p>Primero, el LLM vino por la programación. La programación de computadoras puede puede ser una actividad disfrutable y creativa, pues mucho se trata de resolver acertijos y encontrar las mejores herramientas y algoritmos para llevar la solución a su límite de eficiencia. </p>
+<p>Alrededor de esta actividad se han construido empresas que se benefician de la creatividad al enfocarla en nichos redituables y también han surgido comunidades de personas que comparten conocimientos y misiones que son canalizados en la construcción, por ejemplo, de software libre: software que puede ser distribuido y modificado libremente por los usuarios. Estas comunidades están formadas por programadores que dedican su tiempo y su cariño a un proyecto, y por lo tanto están interesados en que sus programas sean útiles, legible para otros entusiastas, y fáciles de mantener. Las comunidades del software libre se alimentan del trabajo de voluntarios que escriben los programas y voluntarios que los revisan. La programación de computadoras tiene algunas características que la hacen idónea para los LLMs, y cuando estos llegaron, vinieron con promesas fantásticas de múltiplos en la productividad y la democratización de la creación de software: uno no tiene que ser un nerd para crear el programa que uno necesita.</p>
+<p>Pero en el caso de las empresas, el incentivo de reducir costos y aumentar la productividad de acuerdo con la promesa de los LLMs, induce a los programadores a depender cada vez más del chatbot, creando un trabajo que estimula mucho menos la creatividad y el intelecto, y que genera menos satisfacción: la parte interesante del trabajo se está yendo. En el caso de las comunidades de software libre, el producto de la irrupción de los LLMs hasta el momento es la generación de código hecho sin esfuerzo ni cariño para satisfacer una necesidad inmediata. Esto lleva a software que no está escrito por humanos, ni para humanos, y que quizás quedará abandonado por el usuario que lo &#39;creó&#39;. Otra consecuencia es el aumento en la presión de los revisores voluntarios en proyectos de software libre cuando usuarios acompañados de su chatbot comienzan a inundar los foros con programas hechas sin cuidado ni cariño. Estos usuarios empiezan a exigir un esfuerzo de los revisores voluntarios y crean un ambiente de suspicacia en el que uno sospecha de sus pares, pues ¿qué incentivo tiene alguien para invertir su esfuerzo en revisar un programa creado por una máquina?</p>
+<p>Después de la programación &#40;o quizás al mismo tiempo, la máquina no necesita descansar y puede atacar muchos frentes simultáneamente&#41;, el LLM vino por la creación de textos. En 2026 se hicieron famosos casos en que premios literarios son retirados porque se descubre que el escritor externalizó su trabajo a un chatbot. En revistas científicas, cada vez se nota más que algunas personas en la academia le dedican menos tiempo a escribir sus artículos, una de las partes más importantes y creativas del trabajo &#40;la escritura es la parte donde la persona sintetiza y solidifica el conocimiento que puede extraerse del resto su quehacer científico&#41;, para entregárselas a los chatbots. Por supuesto, la competencia es feroz y la Academia está llena de incentivos nocivos, no hay tiempo que perder para escribir esos <em>papers</em>. Terriblemente, no solo la escritura la hacen los LLMs, también la revisión de lo escrito, en donde colegas entregan su tiempo para ayudar a revisar y mejorar un trabajo. Una vez más los revisores voluntarios son inundados por solicitudes de revisar un texto con el empeño que el supuesto autor no invirtió. La confianza entre productores y revisores es un daño colateral.</p>
+<p>Luego vinieron por la creación de gráficos e imágenes, donde se empieza a considerar que el trabajo un humano es muy costoso y puede ser reemplazado por un LLM. Y también alguien que hace música. Y alguien que hace películas. Ahora todos creemos que podemos hacer de todo, pero en realidad no estamos haciendo nada. Le pedimos deseos a una máquina y le pagamos a una empresa billonaria para que nos los cumpla.</p>
+<p>El colmo es el estudio. De pronto parece que al estudiar, lo importante es lograr la calificación. Entregar una que otra tarea hecha por el chat no está tan mal. Que la persona docente la revise con cuidado si quiere, aunque no la hizo nadie. O mejor aún. Que use el chat para revisarla.</p>
+<p>Finalmente, este año el chatbot vino por las matemáticas y la física. Las compañías productoras de chatbots han invertido millones de dólares en poner enjambres de agentes a resolver problemas científicos y publicarlos en artículos mal escritos y con pruebas ilegibles de cientos de miles de páginas &#40;véase la prueba original publicada por Levent Alpöge y OpenAI sobre la Hipótesis de Riemann&#41;. Consideraron que ni siquiera valía la pena dedicar un tiempo a escribir algo legible. Se brincaron los pasos de generación del conocimiento que ocurren en salones de clases, congresos y otros foros. Ellos no se dieron cuenta de que el en el quehacer matemático, el resultado no es lo más importante, sino solo el faro que guía comunidades enteras hacia la construcción de conocimiento &#40;tomo prestado algo del lenguaje de <a href="https://mathandai.org/">&quot;A severe misalignment of AI in mathematics&quot;</a>, un escrito firmado por prominentes matemáticos&#41;. Las matemáticas este año cambiaron para siempre, y aún no sabemos cómo.</p>
+<p>Los entusiastas de la inteligencia artificial son muy rápidos para repetirnos sus mantras cuando escuchan una opinión como la aquí escrita: &quot;Los humanos siguen tomando las decisiones&quot; &quot;La experiencia y el expertise del usuario fueron fundamentales&quot; &quot;La responsabilidad de las decisiones queda con nuestros empleados&quot;. Esto es ingenuo en el mejor de los casos y perverso en el peor. Si la herramienta produce código &#40;o texto, o contenido de otro tipo&#41; cientos de veces más rápido que un humano, es imposible que el humano comprenda todo lo que hizo la máquina con una profundidad suficiente como para tomar decisiones sensatas de forma inmediata, o para explicar con confianza el contenido. A lo más, la culpa permanece con el individuo si algo sale mal, como dice Cory Doctorow en &quot;The Reverse Centaur&#39;s Guide to Life After AI&quot; &#40;Verso, 2016&#41;.</p>
+<p>Pero incluso si pudiéramos seguir entendiendo y revisando en tiempo real que lo que produce el chatbot, debemos aceptar que el crear y el revisar son actividades totalmente distintas, con un nivel muy diferente de ejercicio mental y de satisfacción. Revisar lo que hace un chatbot es una de las actividades menos estimulantes que uno puede hacer, especialmente si es lo que uno hace la mayor parte del día.</p>
+<p>Esto no es el fin, los LLMs mejoran a un ritmo casi inconcebible. Si aún no viene por tu rincón del trabajo creativo, no tardará. Estos días, al menos para mí, la esperanza escasea, pero toca resistir.</p>
+ ]]>
+  </content:encoded>
     
   <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>  
   
@@ -49,6 +68,70 @@
   <description>
     <![CDATA[  How reproducible is an renv environment, really?  ]]>
   </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<p>Modern programming languages provide environment managers to support reproducibility.</p>
+<p>There is a myriad of things that can affect the reproducibility of the results of a code &#40;e.g., system libraries&#41;, but changes in packages and languages across versions are a big source of variation in behavior. </p>
+<p>Therefore, a system is needed so that, given a version of the programming environment and an specification of the packages and their versions, code will continue to work as long as the specified environment is present. An environment manager keeps track of these elements. Furthermore, most modern environment managers help recover that state by installing the specified versions from available sources. This helps sharing code with collaborators and reusing code from ancient projects, for example.</p>
+<p>I recently tried reproducing an environment for the R language. The R version used originally was 4.0.3, released in 2020. The environment manager is <a href="https://rstudio.github.io/renv/">renv</a> and my OS is macOS Tahoe 26.2. &#40;The OS where I first saw the issue is Linux with CentOS 8, but I am reproducing the problem in my Mac&#41;. Old software, but I think this is what an environment manager should be good at. </p>
+<p>Here is a minimal <code>renv.lock</code> that reproduces the issue with only one package. <code>renv.lock</code> <a href="https://rstudio.github.io/renv/articles/renv.html#getting-started">is the file used in renv to specify the versions of packages and of the R language used in a project</a>. The example below is not a very difficult situation because I am not requesting conflicting package versions, just one package &#40;which should bring its own set of dependencies&#41;.</p>
+<pre><code class="language-json">&#123;
+  &quot;R&quot;: &#123;
+    &quot;Version&quot;: &quot;4.0.3&quot;,
+    &quot;Repositories&quot;: &#91;
+      &#123;
+        &quot;Name&quot;: &quot;CRAN&quot;,
+        &quot;URL&quot;: &quot;https://cran.r-project.org&quot;
+      &#125;
+    &#93;
+  &#125;,
+  &quot;Packages&quot;: &#123;
+    &quot;GGally&quot;: &#123;
+      &quot;Package&quot;: &quot;GGally&quot;,
+      &quot;Version&quot;: &quot;2.1.0&quot;,
+      &quot;Source&quot;: &quot;Repository&quot;,
+      &quot;Repository&quot;: &quot;CRAN&quot;
+    &#125;
+  &#125;
+&#125;</code></pre>
+<p>I put this on a working folder. Fired up my R 4.0.3 console, ran <code>renv::activate&#40;&#41;</code> to get some infrastructure set up. Then, I tried to &quot;restore&quot; the environment by installing the specified versions.</p>
+<pre><code class="language-bash">Rscript -e &quot;options&#40;pkgType &#61; &#39;source&#39;&#41;; renv::restore&#40;&#41;&quot;</code></pre>
+<p>In here, I used the option <code>pkgType &#61; &#39;source&#39;</code> to tell renv to install the packages from source. This is to reproduce the way R installs packages in Linux&#40;*&#41;. The result of that line is a failure to install the package due to a dependency &#40;<code>forcats</code>&#41; not being available. Bad news.</p>
+<pre><code class="language-julia"># Bootstrapping renv 1.1.7 ---------------------------------------------------
+- Downloading renv ... OK
+- Installing renv  ... OK- None of the packages recorded in the lockfile are currently installed.
+- Use &#96;renv::restore&#40;&#41;&#96; to restore the project library.
+The following package&#40;s&#41; will be updated:# CRAN -----------------------------------------------------------------------
+- GGally   &#91;* -&gt; 2.1.0&#93;Error: package &#39;forcats&#39; is not available
+Traceback &#40;most recent calls last&#41;:</code></pre>
+<p>This problem seems to come, on the one hand, from the fact that in the main repository for R packages &#40;CRAN&#41; <a href="https://cran.r-project.org/web/packages/policies.html">packages can be removed</a> and <a href="https://cran.r-project.org/src/contrib/Archive/">archived</a> &#40;let&#39;s also link this in here, why not? <a href="https://arilamstein.com/blog/2025/02/12/is-cran-holding-r-back/">Is CRAN holding R back?</a>&#41;. On the other hand, renv environment manager <a href="https://github.com/rstudio/renv/issues/1735">is only equipped to search for package dependencies in the main index of the CRAN repository, and not in the archives</a>. If we take a look at the current index &#40;visited on Jan 31 2026&#41;, we can see that the newest version for <code>forcats</code> is not available for R 4.0.3, this is enough to prevent <code>renv</code> from finding a suitable one. Game over.</p>
+<pre><code class="language-julia">forcats: Tools for Working with Categorical Variables &#40;Factors&#41;Helpers for reordering factor levels &#40;including moving specified levels to front, ordering by first appearance, reversing, and randomly shuffling&#41;, and tools for modifying factor levels &#40;including collapsing rare levels into other, &#39;anonymising&#39;, and manually &#39;recoding&#39;&#41;.
+Version: 	1.0.1
+Depends: 	R &#40;≥ 4.1&#41;
+Imports: 	cli &#40;≥ 3.4.0&#41;, glue, lifecycle, magrittr, rlang &#40;≥ 1.0.0&#41;, tibble
+Suggests: 	covr, dplyr, ggplot2, knitr, readr, rmarkdown, testthat &#40;≥ 3.0.0&#41;, withr
+Published: 	2025-09-25
+DOI: 	10.32614/CRAN.package.forcats
+Author: 	Hadley Wickham &#91;aut, cre&#93;, Posit Software, PBC ROR ID &#91;cph, fnd&#93;
+Maintainer: 	Hadley Wickham &lt;hadley at posit.co&gt;
+BugReports: 	https://github.com/tidyverse/forcats/issues
+License: 	MIT &#43; file LICENSE
+URL: 	https://forcats.tidyverse.org/, https://github.com/tidyverse/forcats
+NeedsCompilation: 	no
+Materials: 	README, NEWS
+CRAN checks: 	forcats results</code></pre>
+<p>The difficulty in reproducing my environment is a mixture between the environment manager itself and the way &#40;CRAN&#41; the most used package repository works. In essence, the renv/CRAN combo seem to ensure reproducibility of an environment only in the short term, when you can trust that all the packages will still be available for your R version in the main index of the CRAN repository.</p>
+<p>There are workarounds &#40;setting as the source for packages, a specific historical snapshot of a repository where all your packages were available, or iterating by manually installing packages from source every time <code>renv::restore</code> crashes&#41;, but these increase the complexity considerably to be considered common advice. I spent a few hours trying to restore my environment and I did not succeed. Hours is a scale of time that should be spent doing science, not trying to install your environment.</p>
+<p>My previous experience with <a href="https://jkrumbiegel.com/pages/2022-08-26-pkg-introduction/">Julia&#39;s <code>Pkg.jl</code></a> and the <a href="https://github.com/JuliaRegistries/General?tab&#61;readme-ov-file#how-do-i-remove-a-package-or-version-from-the-registry">julia general registry</a> tell me that things can and should be better.</p>
+<p>On the engineering part, julia&#39;s package registry is a git repository, which enables keeping track of all the versions that have existed. In the policy part, there is the commitment that the <a href="https://lwn.net/Articles/874250/">package servers &#40;where the actual code is stored&#41; will keep all previous existing versions of published packages</a>. This ensure that even &quot;yanked&quot; versions &#40;versions that are not available for fresh installs due to being faulty&#41; are available for environment reproducibilty. Other languages like Rust also have nice experiences with package managing.</p>
+<p>Is this too much to ask?</p>
+<ul>
+<li><p>Interestingly enough,for Mac and Windows the thing seem to be better as historical binaries are available for all the packages as well.</p>
+</li>
+</ul>
+ ]]>
+  </content:encoded>
     
   <pubDate>Fri, 30 Jan 2026 00:00:00 +0000</pubDate>  
   
@@ -68,6 +151,19 @@
   <description>
     <![CDATA[  La gran incertidumbre para la siguiente temporada de huracanes  ]]>
   </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<p>La temporada de huracanes en México está a menos de un mes de distancia y es tiempo de repasar qué tan bien preparados estamos como sociedad para enfrentar estos fenómenos y su potencial catastrófico. Entre los factores a considerar están el nivel de actividad de la temporada &#40;cosa difícil de estimar con precisión&#41;, la preparación de la población, y qué tan afiladas están las herramientas institucionales de nuestro país &#40;y las de Estados Unidos&#41; para enfrentarlos. Este año, me parece que la última variable es especialmente incierta, pues las instituciones estadounidenses que vigilan la tierra y que son importantes para México están bajo ataque por el gobierno del presidente Donald Trump.</p>
+<p>¿Qué determina que una temporada sea poco o muy mala para un país? Además del número de huracanes y qué tan expuesta esté la población, importa el nivel de preparación de las autoridades y las comunidades para enfrentar uno. Todos los años existe el riesgo de que un ciclón tropical* toque tierra en México y desencadene consecuencias catastróficas, sin importar si la temporada es muy activa o poco activa. Por esto, las autoridades mexicanas de los tres niveles de gobierno deben estar siempre bien equipadas y preparadas para vigilar el tiempo y actuar según se requiera.</p>
+<p> Para vigilar y pronosticar el tiempo, las instituciones de México dependen en gran medida del trabajo de instituciones estadounidenses. Son de particular importancia la Administración Nacional Oceánica y Atmosférica &#40;NOAA&#41; y el Centro Nacional de Huracanes &#40;NHC&#41;, que es el organismo responsable ante la OMM** de proveer información sobre los ciclones tropicales que se ubican en las áreas relevantes para México. Estas instituciones son relevantes para nuestro país porque los expertos y los modelos de pronóstico como los que operan el CENAPRED y el Servicio Meteorológico Nacional de la CONAGUA requieren de datos del estado actual de la atmósfera para poder predecir su evolución. Estos datos típicamente se obtienen de los sistemas de observación y pronóstico global mantenidos por EE. UU. &#40;aunque también se utilizan datos recolectados por México y otros países&#41;. Además de estas simulaciones, Estados Unidos provee observaciones satelitales, procesamiento de datos, mediciones recolectadas por aviones caza huracanes, otras simulaciones computacionales del tiempo. Todos estos datos y herramientas son necesarias para los trabajos y los modelos regionales de pronóstico meteorológico de autoridades, universidades y empresas de meteorología en México.</p>
+<p>La necesidad de recibir información de otros países deriva de razones naturales y políticas. Por un lado, la atmósfera y el océano no se preocupan por límites territoriales, y los fenómenos meteorológicos que en ellos ocurren atraviesan fronteras. Es por esto que, para predecir el tiempo en el territorio mexicano, se requiere información del estado de la atmósfera y el océano en otros lugares como los océanos Atlántico y Pacífico, y los territorios de los países cercanos y lejanos. Por otra parte, Estados Unidos ha contado con los recursos técnicos, humanos, económicos y políticos para desarrollar el sistema de observación y predicción de la atmósfera y el océano más avanzado y con mayor cobertura del mundo, por lo que hay mediciones que solo EE. UU. puede hacer, incluso fuera de su territorio &#40;por ejemplo, los aviones caza huracanes que penetran las tormentas y recolectan información valiosa&#41;. Hasta ahora, EE. UU. ha compartido abiertamente y a través de canales institucionales su información con otros países.</p>
+<p>Sin embargo, las instituciones científicas de Estados Unidos han estado bajo ataque durante el gobierno del presidente Donald Trump. Al tratar de silenciar la ciencia del clima y recortar el presupuesto federal, su administración debilitó la capacidad del país para enfrentar fenómenos hidrometeorológicos extremos, como los huracanes. Por ejemplo, <a href="https://eu.usatoday.com/story/news/nation/2025/03/13/hurricane-hunters-fired-in-noaa-cuts-rehired/81230815007/">en febrero, diez empleados &#40;cuatro tripulantes&#41; fueron despedidos del equipo caza huracanes de la NOAA</a> &#40;algunos de estos empleados fueron recontratados en marzo, pero no todos&#41;. Además, la NOAA ha despedido a cientos de empleados técnicos en distintas oficinas del Servicio Meteorológico Nacional de los EE. UU. &#40;NWS&#41; y está reduciendo o eliminando totalmente las actividades de investigación de estas y otras instituciones que se ocupan de entender el tiempo y el clima. Los despidos en el NWS ya han causado la disminución de sondas atmosféricas enviadas en algunas oficinas y que alimentan sus pronósticos, <a href="https://edition.cnn.com/2025/05/02/weather/nws-forecasting-layoffs-trump">y algunos empleados temen que los avisos meteorológicos no lleguen a tiempo</a>.</p>
+<p>El riesgo para México no es solo que la información deje de existir &#40;el peor escenario&#41;, o sea de menor calidad. También es posible que la información no llegue a tiempo, lo que puede tener fuertes consecuencias. Si una de las piezas de todo el mecanismo de generación y procesamiento de información no provee información a tiempo, las autoridades y la población tienen menos tiempo para reaccionar. El huracán Otis de 2023 es una muestra de la importancia de la información pronta. La rápida intensificación de Otis y los malos pronósticos computacionales &#40;nacionales y extranjeros&#41; disminuyeron el tiempo disponible de preparación de los tres niveles del gobierno mexicano. <a href="https://theeyewall.com/trying-to-make-sense-of-why-otis-exploded-en-route-to-acapulco-this-week/">Fue la primera misión de un avión caza huracanes estadounidense hacia esta tormenta la que, al penetrar en el ojo, dio la primera señal de que el huracán era mucho más intenso de lo que los pronósticos y estimaciones mostraban</a>. De no haber habido misión caza huracanes en ese momento, el gobierno de México habría tenido aún menos tiempo para alertar a la población.</p>
+<p>No es muy aventurado decir que los cambios en las instituciones estadounidenses podrían reducir la calidad de los pronósticos meteorológicos que alimentan a los modelos de los organismos mexicanos, aunque la forma final de las afectaciones no la sabremos hasta que avance la temporada. Sin embargo, no necesitamos esperar a la temporada para empezar a pensar a futuro. El contexto actual llama, como en muchas otras áreas, a redoblar esfuerzos para ampliar nuestras propias capacidades técnicas y fortalecer alianzas con otros países interesados, de manera que nuestra preparación sea más robusta ante cambios políticos externos. Solo de esta forma, reduciremos la incertidumbre en las variables sociales e institucionales de la vulnerabilidad de México ante los huracanes.</p>
+<p>&#42; Un huracán es un ciclón tropical muy intenso. Siendo totalmente formales, no todos los ciclones tropicales son huracanes. En este texto, sin embargo, uso los términos de la misma forma. &#42;* Organización Meteorológica Mundial</p>
+ ]]>
+  </content:encoded>
     
   <pubDate>Tue, 06 May 2025 00:00:00 +0000</pubDate>  
   
@@ -87,6 +183,19 @@
   <description>
     <![CDATA[  Las lluvias en Chalco no explican el desastre  ]]>
   </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<p>Apareció en <a href="https://redaccion.nexos.com.mx/las-lluvias-en-chalco-no-explican-el-desastre/">nexos</a></p>
+<p>Desde hace varios días, algunas familias en Chalco han vivido en casas inundadas por aguas negras. Una de las primeras declaraciones de las autoridades de protección civil del Estado de México ante la crisis fue que esta se debía en parte a lluvias atípicamente intensas. Días después, la periodista Fanny Miranda demostró que <a href="https://www.milenio.com/politica/comunidad/smn-senala-que-lluvias-en-chalco-no-fueron-intensas">las lluvias que precedieron la inundación no fueron atípicas para la temporada</a>, y que el desastre tuvo más que ver con la acumulación de basura en el drenaje.</p>
+<p>Las autoridades de Chalco no son las únicas que han culpado rápidamente a la meteorología por una crisis de la que son responsables. En los últimos años, el país ha experimentado varios desastres asociados con fenómenos meteorológicos. Abundan los ejemplos, pero enfoquémonos en las inundaciones recientes en Chalco; en el huracán Otis de 2023, que dejó 51 muertos y muchos desaparecidos; y en las inundaciones en Tula en 2021, que provocaron fallas eléctricas en un hospital, lo que resultó en la trágica muerte de catorce pacientes. En todos estos eventos, los gobiernos de distintos niveles atribuyeron la catástrofe, al menos en parte, a lo atípico del evento meteorológico. Esta respuesta ya no es satisfactoria, porque parece que, al ofrecerla, las autoridades buscan transferir parte de la responsabilidad a la naturaleza, sugiriendo que la catástrofe era inevitable.</p>
+<p>Es cierto que algunos desastres están asociados con fenómenos extremos &#40;que, por definición, son atípicos&#41; y que estos fenómenos podrían aumentar en intensidad y frecuencia en el futuro. Uno de los efectos mejor identificados del cambio climático causado por las actividades humanas es el aumento de la temperatura de la atmósfera. Por procesos físicos bien conocidos, una atmósfera más caliente puede contener más vapor de agua que una más fría. Esto significa que, a mayor temperatura, una mayor cantidad de agua puede estar disponible para convertirse en lluvia. Por lo tanto, en el clima actual, lluvias más intensas son más probables que en el pasado, y lo serán aún más en el futuro. Estas lluvias intensas aumentan la probabilidad de inundaciones y tormentas severas.</p>
+<p>En vista de todo esto, escuchar a las autoridades repetir la misma frase no resulta chocante porque sea falso que las lluvias hayan sido atípicas &#40;excepto en algunos casos, como el de Chalco, donde las lluvias no fueron especialmente intensas&#41;. No, escuchar a las autoridades evadir su responsabilidad culpando a la naturaleza es molesto porque, incluso si una crisis está asociada a hechos meteorológicos sin precedentes, en la mayoría de los casos la crisis podría haberse evitado o mitigado con acciones responsables de los gobiernos.</p>
+<p>Además de Chalco, el primer ejemplo que viene a la mente es el huracán Otis, que azotó Acapulco y Coyuca de Benítez el año pasado. Otis ha sido el huracán más intenso en tocar tierra en la cuenca del Pacífico Oriental desde que se tienen registros; su ritmo de intensificación también fue especialmente rápido. Todos los modelos computacionales de pronóstico fallaron gravemente al predecir la intensidad del huracán. Por estos factores, los gobiernos supieron con poca anticipación que el huracán tocaría tierra como una poderosa tormenta de categoría 5. Fue un evento sin precedentes, como lo mencionó el presidente de México en su conferencia matutina. Sin embargo, al indagar sobre las razones de tan poco aviso, hallamos, entre otras cosas, que el radar meteorológico de Acapulco &#40;manejado por la Conagua&#41; lleva varios años sin funcionar. No sólo eso: <a href="https://aristeguinoticias.com/3010/entrevistas-completas/perdimos-mucho-tiempo-y-reporte-de-huracan-otis-no-fue-optimo-rosengaus-video/">hoy México cuenta con menos radares que en 1994</a>, cuando el Instituto Mexicano de Tecnología del Agua recomendó a Conagua incrementar la cobertura de radares. La falta de instrumentos como radares o boyas marinas reduce las fuentes de información con las que cuentan los meteorólogos e impacta la calidad de los pronósticos computacionales. Con una planificación a largo plazo, la pérdida de vidas pudo haber sido menor, incluso con lo extraordinario del huracán.</p>
+<p>El último de los ejemplos recientes es la tragedia ocurrida en 2021 en el Hospital General de Zona con Unidad de Medicina Familiar 5 del IMSS de Tula, Hidalgo. En este evento, catorce pacientes murieron al quedarse sin energía eléctrica los equipos que los mantenían con vida. Nuevamente, el reflejo automático de diversos niveles de gobierno fue culpar a las “lluvias atípicas”. Días después se supo que, aunque hubo días de intensa precipitación, <a href="https://animalpolitico.com/sociedad/videos/inundacion-en-tula-la-tragedia-que-se-pudo-evitar">la principal causa de la tragedia</a> fue una combinación del desfogue de presas, el manejo del drenaje de la cuenca del Valle de México, y la falta de coordinación entre autoridades de protección civil de distintos niveles y el IMSS.</p>
+<p>El clima de hoy no es el mismo que el de hace cuarenta años. Actualmente, los eventos extremos como lluvias atípicas, tormentas intensas, sequías y olas de calor <a href="https://cambioclimatico.unam.mx/wp-content/uploads/2023/11/estado-y-perspectivas-del-cambio-climatico-en-mexico-un-punto-de-partida-unam.pdf">son más probables que antes y menos probables que en el futuro</a>. Pero esto no es una sorpresa. Tanto activistas como miembros de la comunidad científica lo han advertido con antelación, y las experiencias recientes nos han mostrado lo costoso que es no planear para el clima del futuro. Las autoridades del pasado debieron escuchar e invertir en protocolos e infraestructura; las autoridades del presente deben hacer lo mismo. En 2024, culpar a las lluvias atípicas por los estragos causados por una crisis es, también, admitir la falta de planificación. Es tiempo de que las autoridades vean a las “lluvias atípicas” como un llamado urgente de atención y no como un chivo expiatorio. El precio de no hacerlo lo pagarán, como siempre, los más vulnerables.</p>
+ ]]>
+  </content:encoded>
     
   <pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate>  
   
@@ -106,6 +215,36 @@
   <description>
     <![CDATA[  ¿Es necesaria una categoría 6 para huracanes?  ]]>
   </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<p>Apareció en <a href="https://planeteando.org/2024/02/19/es-necesaria-una-categoria-6-para-huracanes/">Planeteando</a></p>
+<p>La semana pasada se publicaron, en la revista de la Academia Nacional de las Ciencias de Estados Unidos, dos piezas que introducen la idea de agregar una categoría 6 a la escala Saffir-Simpson de intensidad de los huracanes<sup id="fnref:1">[1]</sup>. El título de los dos artículos es muy llamativo y alarmante &#40;“La creciente ineptitud de una escala abierta de vientos huracanados en un mundo en calentamiento”, un trabajo de investigación revisado por pares de Wehner y Kossin &#91;1&#93; y “Los huracanes de categoría 6 ya están aquí”, una pieza de opinión del Dr. Michael E. Mann &#91;2&#93;&#41;, lo que hizo que la noticia fuera recogida por muchos medios de comunicación de todo el mundo &#40;por ejemplo, <a href="https://aristeguinoticias.com/0602/kiosko/huracanes-cientificos-plantean-crear-categoria-6-por-ser-cada-vez-mas-fuertes-y-destructivos/">Aristegui Noticias</a> y <a href="https://cnnespanol.cnn.com/2024/02/06/aumento-categoria-6-huracanes-saffir-simpson-trax/">CNN en español</a>&#41;. Por la importancia de atacar la crisis climática global, es entendible y aplaudible que los medios masivos de comunicación hagan eco de estudios científicos sobre los riesgos asociados al clima. Pero entre tanto alboroto es necesario tomar un paso atrás para ver en qué contexto se emite y qué problemas podría resolver esta propuesta. </p>
+<p>La escala Saffir-Simpson es utilizada por los servicios meteorológicos para comunicar el peligro que representa un huracán debido a sus vientos. A mayor rapidez de los vientos, mayor categoría. Las categorías van desde 1 &#40;vientos entre 119 km/h y 153 m/s&#41; a la categoría 5 &#40;vientos mayores a 251 km/h&#41;. Actualmente no hay una categoría más alta que la 5, pues se considera que vientos cercanos a los 251 km/h representan un riesgo total de destrucción de las construcciones y pérdida de vida &#40;una situación catastrófica&#41;. Aunque es una herramienta muy útil, la escala Saffir-Simpson no es perfecta. Entre sus debilidades destaca basarse solamente en la velocidad del viento, sin tomar en cuenta peligros debidos al agua &#40;por ejemplo, lluvia y aumento en la marea&#41;, que son las principales causas de muertes y daños causadas por huracanes<sup id="fnref:2">[2]</sup>. De entrada, no parece que agregar una nueva categoría 6 ayude a subsanar esta u otras debilidades, pero quizás ese no sea el objetivo de la propuesta. Veamos qué dicen los artículos.</p>
+<p>El artículo de Wehner y Kossin contesta la pregunta “¿qué estaríamos observando si existiera una categoría 6 que comenzara a los vientos de 309 km/h?”. Los autores utilizan datos de observaciones de huracanes, además de simulaciones climáticas para concluir, entre otras cosas que: 1.- De todos los huracanes de los que se tienen registros confiables, todos los que entrarían en la categoría 6 ocurrieron en la última década &#40;los datos lo corroboran, pero el registro es muy corto para hacer inferencias en escalas de tiempo relevantes al clima&#41;. 2.- El número de días con las condiciones climáticas adecuadas para sustentar huracanes de categoría 6 se ha triplicado si comparamos los periodos 1979-1998 y 1999-2018, y 3.- Es muy poco probable que este aumento se hubiera observado de no ser por el calentamiento global causado por las emisiones de gases de efecto invernadero desde la revolución industrial. </p>
+<p>Los argumentos para concluir los puntos 2 y 3 parecen ser robustos y tienen una base teórica sólida en el modelo de la intensidad potencial de los huracanes, desarrollado por Kerry Emanuel hace algunas décadas. Esta conceptualización es la más sencilla que tenemos para entender la máxima intensidad que un huracán podría alcanzar dado un clima. Según ella, la máxima intensidad que podrían obtener los huracanes está dada por la diferencia entre la temperatura de la superficie del océano &#40;caliente&#41;, y la de la atmósfera a unos 15 km de altura &#40;fría&#41;. Esta relación implica que al aumentar la temperatura del océano &#40;por ejemplo por el calentamiento global&#41;, la máxima intensidad posible para un huracán debe aumentar &#40;si todos los otros factores se mantienen sin cambio&#41;.</p>
+<p>En resumen, Wehner y Kossin usan una hipotética categoría 6 como herramienta para mostrar claramente que la distribución de intensidades &#40;qué tantos huracanes son muy intensos, qué tantos son poco intensos y qué tan intensos son&#41;, está cambiando por el cambio climático, pero no llegan a proponer firmemente su inclusión en la escala Saffir-Simpson.</p>
+<p>Por otro lado, la pieza de Mann recoge estos resultados para fortalecer su propuesta de introducir la categoría 6. Aunque Mann reconoce que esta propuesta no subsanaría algunas debilidades de la escala Saffir-Simpson, también sostiene que algunas de las objeciones son obsoletas en el nuevo clima. Por ejemplo, dice, las regulaciones y la tecnología de construcción han mejorado desde que se creó la escala &#40;los años 70&#41;, por lo que los vientos que antes eran totalmente destructivos quizás ya no lo sean ahora. Según este argumento, la nueva categoría 6 comprendería a los huracanes que actualmente podrían resultar catastróficos. Pero el argumento principal de Mann parece ser que al agregar una categoría a la escala Saffir-Simpson, se está mandando un mensaje sobre la importancia de atender el cambio climático. En concreto, Mann dice algo así como “Desde el punto de vista de política pública, es absolutamente crítico que el público y los creadores de las políticas públicas entiendan el aumento en las amenazas costeras causado por huracanes cada vez más intensos, dañinos y mortíferos”.</p>
+<p>Entonces, ambos artículos llaman la atención sobre cómo el riesgo por huracanes está cambiando debido al cambio climático antropogénico. ¿Hay argumentos para sostener esto? Por supuesto, como este y muchos otros artículos muestran. Es urgente que las personas con poder de decisiones, especialmente en cuestión de regulación y de política pública lo entiendan. Por otro lado ¿Es la escala Saffir-Simpson la herramienta adecuada para llevar este mensaje? En mi opinión no lo es, pero es una discusión que vale la pena tener.</p>
+<p>Al final, la discusión sobre la adición de una nueva categoría es más bien una discusión sobre la comunicación del riesgo durante eventos de peligro. La escala Saffir-Simpson sirve principalmente para calibrar la respuesta de los organismos de protección civil durante la llegada a tierra de un huracán y para ayudar a la gente a tomar decisiones prontas. En este contexto, ¿es necesario agregar una nueva categoría? ¿Hay personas que no toman acciones decisivas al escuchar que se aproxima un huracán categoría 5 pero que sí lo harían si existe una amenaza categoría 6? ¿La existencia de una categoría 6 disminuiría la percepción de lo riesgosos que son un huracán categoría 4 o un categoría 5? Considerando estos puntos, yo dudo que una categoría 6 sea necesaria. Sin embargo, las personas más capacitadas para contestar son los científicos sociales, los comunicólogos, los especialistas en protección civil y la gente que estudia la actuación de las personas ante un riesgo inminente.</p>
+<p><table class="fndef" id="fndef:1">
+    <tr>
+        <td class="fndef-backref">[1]</td>
+        <td class="fndef-content">Formalmente, sólo usamos el término huracán para los ciclones tropicales más intensos. Por practicidad, aquí uso el término huracán para todos los ciclones tropicales.</td>
+    </tr>
+</table>
+ <table class="fndef" id="fndef:2">
+    <tr>
+        <td class="fndef-backref">[2]</td>
+        <td class="fndef-content">El caso de Otis &#40;2023&#41; en México es particular porque en este huracán casi todo el daño fue por viento pero esto no es la norma.</td>
+    </tr>
+</table>
+ Referencias:</p>
+<p>&#91;1&#93; Wehner, M. F., &amp; Kossin, J. P. &#40;2024&#41;. The growing inadequacy of an open-ended Saffir–Simpson hurricane wind scale in a warming world. Proceedings of the National Academy of Sciences, 121&#40;7&#41;, e2308901121. <a href="https://doi.org/10.1073/pnas.2308901121">https://doi.org/10.1073/pnas.2308901121</a></p>
+<p>&#91;2&#93; Mann, M. E. &#40;2024&#41;. Cat 6 hurricanes have arrived. Proceedings of the National Academy of Sciences, 121&#40;7&#41;, e2322597121. <a href="https://doi.org/10.1073/pnas.2322597121">https://doi.org/10.1073/pnas.2322597121</a></p>
+<p>&#91;3&#93; National Hurricane Center, N. &#40;2021&#41;. The Saffir-Simpson Hurricane Wind Scale. Recuperado el 12 de febrero de 2024, from <a href="https://www.nhc.noaa.gov/pdf/sshws.pdf">https://doi.org/10.1073/pnas.2322597121</a></p>
+ ]]>
+  </content:encoded>
     
   <pubDate>Thu, 18 Jan 2024 00:00:00 +0000</pubDate>  
   
@@ -125,6 +264,36 @@
   <description>
     <![CDATA[  Is a sixth category for hurricanes necessary?  ]]>
   </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<p>Appeared in <a href="https://planeteando.org/2024/02/19/es-necesaria-una-categoria-6-para-huracanes/">Planeteando &#40;spanish&#41;</a></p>
+<p>Last week, two pieces were published in the National Academy of Sciences of the United States journal, introducing the idea of adding a Category 6 to the Saffir-Simpson hurricane intensity scale<sup id="fnref:1">[1]</sup>. The titles of the two articles are attention-grabbing and alarming &#40;&quot;The growing inadequacy of an open scale of hurricane winds in a warming world,&quot; a peer-reviewed research paper by Wehner and Kossin &#91;1&#93;, and &quot;Category 6 hurricanes are already here,&quot; an opinion piece by Dr. Michael E. Mann &#91;2&#93;&#41;, leading to widespread coverage by various media outlets around the world &#40;e.g., <a href="https://aristeguinoticias.com/0602/kiosko/huracanes-cientificos-plantean-crear-categoria-6-por-ser-cada-vez-mas-fuertes-y-destructivos/">Aristegui Noticias</a> and <a href="https://cnnespanol.cnn.com/2024/02/06/aumento-categoria-6-huracanes-saffir-simpson-trax/">CNN en español</a>&#41;. Given the importance of addressing the global climate crisis, it&#39;s understandable and commendable that mass media echo scientific studies on climate-related risks. However, amidst all the buzz, it&#39;s crucial to take a step back and examine the context in which this proposal is made and what issues it might address.</p>
+<p>The Saffir-Simpson scale is used by meteorological services to communicate the danger posed by a hurricane due to its winds. The higher the wind speed, the higher the category. Categories range from 1 &#40;winds between 119 km/h and 153 m/s&#41; to Category 5 &#40;winds exceeding 251 km/h&#41;. Currently, there is no category higher than 5, as winds near 251 km/h are considered a total risk of destruction to structures and loss of life &#40;a catastrophic situation&#41;. While a valuable tool, the Saffir-Simpson scale is not perfect. One notable weakness is its sole reliance on wind speed, neglecting water-related hazards &#40;e.g., rain and storm surge&#41;, which are the primary causes of deaths and damages caused by hurricanes<sup id="fnref:2">[2]</sup>. At first glance, adding a new Category 6 doesn&#39;t seem to address this or other weaknesses, but perhaps that&#39;s not the primary goal of the proposal. Let&#39;s delve into what the articles have to say.</p>
+<p>Wehner and Kossin&#39;s article answers the question, &quot;What would we be observing if there were a Category 6 starting at wind speeds of 309 km/h?&quot; The authors use hurricane observation data and climate simulations to conclude, among other things, that: 1. Of all hurricanes with reliable records, those that would fall into Category 6 occurred in the last decade &#40;supported by data, but the record is too short for inferences on time scales relevant to climate&#41;, 2. The number of days with climatic conditions suitable for sustaining Category 6 hurricanes has tripled when comparing the periods 1979-1998 and 1999-2018, and 3. This increase is highly unlikely to have been observed without the global warming caused by greenhouse gas emissions since the industrial revolution.</p>
+<p>The arguments supporting points 2 and 3 appear robust and are theoretically grounded in the potential hurricane intensity model developed by Kerry Emanuel decades ago. This conceptualization is the simplest way we have to understand the maximum intensity a hurricane could reach given a climate. According to it, the maximum intensity hurricanes could attain is determined by the difference between the ocean surface temperature &#40;warm&#41; and the atmosphere&#39;s temperature at about 15 km altitude &#40;cold&#41;. This relationship implies that as ocean temperature increases &#40;e.g., due to global warming&#41;, the maximum possible intensity for a hurricane must increase &#40;if all other factors remain unchanged&#41;.</p>
+<p>In summary, Wehner and Kossin use a hypothetical Category 6 as a tool to clearly show that the distribution of intensities &#40;how many hurricanes are very intense, how many are less intense, and how intense they are&#41; is changing due to climate change. However, they do not firmly propose its inclusion in the Saffir-Simpson scale.</p>
+<p>On the other hand, Mann&#39;s piece picks up these results to strengthen his proposal to introduce Category 6. While Mann acknowledges that this proposal wouldn&#39;t address some weaknesses of the Saffir-Simpson scale, he argues that some objections are outdated in the new climate. For instance, he notes that regulations and construction technology have improved since the scale was created in the 1970s, meaning winds that were once entirely destructive may not be so now. According to this argument, Category 6 would encompass hurricanes that could currently be catastrophic. However, Mann&#39;s main argument seems to be that by adding a category to the Saffir-Simpson scale, a message is sent about the importance of addressing climate change. Specifically, Mann states something along the lines of &quot;From a public policy perspective, it is absolutely critical that the public and policymakers understand the increasing coastal threats caused by hurricanes that are becoming more intense, damaging, and deadly.&quot;</p>
+<p>Both articles draw attention to how the hurricane risk is changing due to anthropogenic climate change. Are there arguments to support this? Certainly, as this and many other articles demonstrate. It is urgent that decision-makers, especially in regulation and public policy, understand this. On the other hand, is the Saffir-Simpson scale the right tool to convey this message? In my opinion, it is not, but it&#39;s a discussion worth having.</p>
+<p>In the end, the discussion about adding a new category is more about risk communication during hazard events. The Saffir-Simpson scale primarily serves to calibrate the response of civil protection agencies during a hurricane&#39;s landfall and to help people make prompt decisions. In this context, is adding a new category necessary? Are there individuals who wouldn&#39;t take decisive actions upon hearing about a Category 5 hurricane but would if there&#39;s a Category 6 threat? Would the existence of a Category 6 diminish the perception of how risky Category 4 or Category 5 hurricanes are? Considering these points, I doubt that Category 6 is necessary. However, those best equipped to answer are social scientists, communicators, civil protection specialists, and those who study people&#39;s behavior in the face of imminent risk.</p>
+<p><table class="fndef" id="fndef:1">
+    <tr>
+        <td class="fndef-backref">[1]</td>
+        <td class="fndef-content">Formally, we use the term hurricane only for the most intense tropical cyclones. For practicality, I use the term hurricane for all tropical cyclones here.</td>
+    </tr>
+</table>
+ <table class="fndef" id="fndef:2">
+    <tr>
+        <td class="fndef-backref">[2]</td>
+        <td class="fndef-content">The case of Otis &#40;2023&#41; in Mexico is particular because in this hurricane, almost all damage was due to wind, but this is not the norm.</td>
+    </tr>
+</table>
+ Referencias:</p>
+<p>&#91;1&#93; Wehner, M. F., &amp; Kossin, J. P. &#40;2024&#41;. The growing inadequacy of an open-ended Saffir–Simpson hurricane wind scale in a warming world. Proceedings of the National Academy of Sciences, 121&#40;7&#41;, e2308901121. <a href="https://doi.org/10.1073/pnas.2308901121">https://doi.org/10.1073/pnas.2308901121</a></p>
+<p>&#91;2&#93; Mann, M. E. &#40;2024&#41;. Cat 6 hurricanes have arrived. Proceedings of the National Academy of Sciences, 121&#40;7&#41;, e2322597121. <a href="https://doi.org/10.1073/pnas.2322597121">https://doi.org/10.1073/pnas.2322597121</a></p>
+<p>&#91;3&#93; National Hurricane Center, N. &#40;2021&#41;. The Saffir-Simpson Hurricane Wind Scale. Recuperado el 12 de febrero de 2024, from <a href="https://www.nhc.noaa.gov/pdf/sshws.pdf">https://doi.org/10.1073/pnas.2322597121</a></p>
+ ]]>
+  </content:encoded>
     
   <pubDate>Thu, 18 Jan 2024 00:00:00 +0000</pubDate>  
   
@@ -144,6 +313,146 @@
   <description>
     <![CDATA[  Implementando una parameterización convectiva para la GPU usando Oceananigans.jl  ]]>
   </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<p>En esta entrada comparto mi experiencia sobre lo fácil que es extender las capacidades de Oceananigans.jl en el lenguaje de programación Julia con la ayuda de CUDA.jl y Oceananigans.jl. Todo el código mostrado en esta entrada del blog puede encontrarse <a href="https://github.com/aramirezreyes/RamirezReyes_ShallowWaterInFPlane/commit/8834855f91e7d76364f7e553a258ae4fc2daa08f">aquí</a></p>
+<p><img src="https://aramirezreyes.github.io/assets/img/tcs_shallow_water.png" alt="Ciclones tropicales en un modelo de aguas poco profundas con una parametrización convectiva" /></p>
+<p><a href="https://github.com/CliMA/Oceananigans.jl">Oceananigans.jl</a> se describe como &quot;Un software escrito en Julia para una dinámica de fluidos rápida, amigable y flexible con sabor a océano en CPUs y GPUs. Se ha desarrollado como parte de la <a href="https://clima.caltech.edu">Climate Modelling Alliance</a>. Realmente cumple lo que promete, ya que ejecutar una de las simulaciones de ejemplo en las GPU &#40;unidades de procesamiento gráfico&#41; es tan fácil como cambiar una línea de un script para que diga &quot;GPU&quot; en lugar de &quot;CPU&quot;.</p>
+<p>Una de mis cosas favoritas del lenguaje julia es que la distancia entre un &quot;usuario&quot; y un &quot;desarrollador&quot; es mucho menor que en otros lenguajes de alto nivel. Esto significa que si eres capaz de escribir un script para ejecutar una simulación utilizando el paquete de otra persona, tienes casi todas las habilidades necesarias para escribir un código rápido que funcione tan bien como escribir código en el lenguaje C &#40;el estándar de oro&#41; y que se parezca a la implementación de la mayoría de las funciones disponibles en el lenguaje. </p>
+<p>Aquí muestro cómo trabajar con Oceananigans.jl es una experiencia fantástica, y que extender sus capacidades para trabajar en una GPU es casi tan fácil como hacerlo para la CPU.</p>
+<p>Lo que quiero hacer es extender el modelo de aguas someras disponible en Oceananigans, e implementar una representación de la convección &#40;el modelo de aguas someras puede representar nuestra atmósfera y la convección representa tormentas&#41;. Si no te interesan los detalles de este modelo, puedes saltarte la siguiente sección e ir directamente a la Implementación.</p>
+<h2 id="el_modelo">El modelo</h2>
+<p>El modelo que estamos implementando es el de <a href="https://arxiv.org/abs/1210.5533">Yang 2013</a>. El conjunto completo de ecuaciones que resolveremos es:</p>
+<a id="swsystem" class="anchor"></a>\[\begin{aligned}
+  \frac{\partial u}{\partial t} + u\frac{\partial u}{\partial x} + v\frac{\partial u}{\partial y} -fv & = -g \frac{\partial h}{\partial x} -\frac{u}{\tau_d} \\
+  \frac{\partial v}{\partial t} + u\frac{\partial v}{\partial x} + v\frac{\partial v}{\partial y} + fu & = -g \frac{\partial h}{\partial y} -\frac{v}{\tau_d} \\
+  \frac{\partial h}{\partial t} + \nabla \cdot (\mathbf{u}h) & = Q(x,y,t) -\frac{h - h_0}{\tau_d}  + F_{rs},
+\end{aligned}\]
+<p>Se trata de las conocidas <a href="https://en.wikipedia.org/wiki/Shallow_water_equations">ecuaciones de aguas someras</a> que ya están resueltas por el modelo ShallowWaterModel en Oceananigans.jl. Añadimos algo de fricción en todos los campos para ser consistentes con otros estudios, y un forzamiento al campo de altura &#40;h&#41;. Esta es nuestra parametrización convectiva que añade &quot;masa&quot; al campo h de la siguiente manera:</p>
+\[\begin{aligned}
+  Q(x,y,t) & = \begin{cases}
+    -\frac{q}{r_c \tau_c} \left [ 1 - \left ( \frac{\Delta t - \tau_c/2}{\tau_c/2} \right )^2 \right ] \left ( 1 - \frac{r^2}{r_c^2} \right ) & \textrm{when a convective event is active}\\
+    0,& \textrm{otherwise},
+    \end{cases}
+\end{aligned}\]
+<p>donde \(q\), \(t_c\) y \(r_c\) son la magnitud, el radio y la duración de los eventos convectivos, \(\Delta t\) es el tiempo transcurrido desde el inicio del evento convectivo y \(r\) es la distancia desde el punto en que se desencadenó un evento convectivo. Cada evento convectivo se desencadena cuando la masa del sistema supera cierto umbral, lo que representa un sumidero de masa. Esta parametrización es interesante porque puede reproducir algunas formas de convección organizada como la <a href="https://en.wikipedia.org/wiki/Madden&#37;E2&#37;80&#37;93Julian_oscillation">oscilación de Madden-Julian</a> que afecta al tiempo meteorológico en buena parte del globo y que sigue desconcertando a los científicos. Nosotros queremos utilizarlo para estudiar cómo se forman e intensifican los huracanes.</p>
+<h2 id="la_implementación">La implementación</h2>
+<h3 id="intento_de_implementación_1">Intento de implementación 1</h3>
+<p>Vamos a pensar en un solo punto de la red. Nuestra hoja de ruta es:</p>
+<ol>
+<li><p>Comprobar si este punto &#40;i,j&#41; cumple las condiciones para inyectar masa.</p>
+</li>
+<li><p>Si es convectivo, recorre sus alrededores, añadiendo masa a cada vecino.</p>
+</li>
+</ol>
+<h3 id="la_programación_paralela_requiere_pensar_las_cosas_de_manera_diferente_o_evitar_una_condición_de_carrera">La programación paralela requiere pensar las cosas de manera diferente &#40;o evitar una condición de carrera&#41;</h3>
+<p>Aunque la hoja de ruta anterior parece razonable, tiene una limitación: no se puede paralelizar fácilmente. Imagina un punto &#40;A&#41; que cae entre dos eventos convectivos &#40;C1 y C2&#41;. La estrategia de paralelización consistiría en que cada unidad de procesamiento diferente &#40;podría ser cada núcleo de una CPU/GPU o cada tarea&#41; se encargaría de un evento convectivo. Al añadir masa, cada evento convectivo leerá el valor original almacenado en A y añadirá su propia parte de masa. Esto puede ocurrir de dos maneras:</p>
+<ol>
+<li><p>C1 lee el valor inicial de A y le añade masa. 2. C2 lee el valor actualizado y le añade masa. Éxito.</p>
+</li>
+<li><p>C1 y C2 leen el valor original de A y ambos le añaden masa. Luego se actualizan con su propio valor nuevo al mismo tiempo. ¡Error&#33; El valor final no contiene la masa de ambos eventos convectivos, sino sólo del último que escribió su valor actualizado. <strong>Esto se llama una condición de carrera</strong>. </p>
+</li>
+</ol>
+<p>El problema se agrava si tenemos más de dos eventos convectivos añadiendo masa al mismo tiempo. Tenemos que repensar la estrategia.</p>
+<h3 id="intento_de_implementación_2">Intento de implementación 2</h3>
+<p>Si esperamos paralelizar el problema, necesitamos otra estrategia. He aquí una segunda propuesta. </p>
+<p>Pensemos de nuevo en un punto &#40;i,j&#41; de la malla.</p>
+<ol>
+<li><p>Recorrer sus alrededores.</p>
+</li>
+<li><ol start="2">
+<li><p>Si algún punto vecino es convectivo, añade masa a &#40;i,j&#41;.</p>
+</li>
+</ol>
+</li>
+</ol>
+<p>La diferencia es sutil, pero si paralelizamos la segunda propuesta, no existe ninguna condición de carrera, ya que cada punto de la matriz &quot;masa&quot; sólo sería escrito por una unidad de procesamiento en cada paso de tiempo. Nos quedaremos con ésta. Este problema puede llamarse &quot;embarazosamente paralelo&quot; porque cada unidad de procesamiento puede hacer su propia tarea sin preocuparse de intercambiar información con las demás. Esto es algo en lo que las GPUs son muy buenas y esta característica motiva el resto del trabajo.</p>
+<h3 id="implementación_en_la_cpu">Implementación en la CPU</h3>
+<p>Para implementar nuestra parametrización convectiva, necesitaremos dos arrays auxiliares. Uno almacenará una condición booleana para indicar si cada punto es convectivo. El otro almacenará el momento en que cada punto comenzó a convectar la última vez. Vamos a llamarlos &quot;isconvecting&quot; y &quot;convection<em>triggered</em>time&quot;. Estos dos tendrán el mismo tamaño que el campo <code>h</code> y otros campos del dominio. Ahora, necesitamos una función que, en cada paso de tiempo, evalúe las condiciones en cada punto del dominio y decida es la parametrización convectiva debe actuar. Ahora queremos que en cada paso de tiempo, estas dos matrices se actualicen con la información actual sobre los puntos que deben ser convectivos.</p>
+<pre><code class="language-plaintext">Para cada punto del dominio
+	Calcula el tiempo que ha estado convectando
+	¿Ha estado este punto convectando menos de lo previsto? o
+	¿Está este punto por debajo del umbral de convección? o
+	¿Es este punto un nuevo punto de convección?
+	Si alguna de estas tres condiciones es cierta
+		actualiza una matriz para indicar que este punto está convectando e indica cuándo empezó
+	fin
+fin</code></pre>
+<p>Que en Julia se ve:</p>
+<pre><code class="language-julia">function update_convective_events_cpu&#33;&#40;isconvecting,convection_triggered_time,h,t,τ_convec,h_threshold&#41;
+	for ind in eachindex&#40;h&#41;
+		time_convecting &#61; t - convection_triggered_time&#91;ind&#93;
+		needs_to_convect_by_time &#61; isconvecting&#91;ind&#93; * &#40;time_convecting &lt; τ_convec&#41; #ha sido convectivo por poco timepo?
+		needs_to_convect_by_height &#61; h&#91;ind&#93; &gt;&#61; h_threshold
+		will_start_convecting &#61; needs_to_convect_by_height * iszero&#40;needs_to_convect_by_time&#41; #necesitamos actualizar el timepo?
+		needs_to_convect &#61; needs_to_convect_by_time | needs_to_convect_by_height
+		isconvecting&#91;ind&#93; &#61; needs_to_convect
+		convection_triggered_time&#91;ind&#93; &#61; ifelse&#40;will_start_convecting, t, convection_triggered_time&#91;ind&#93;&#41;
+	end
+    return nothing
+end</code></pre>
+<p>Ahora, queremos que cada unidad de procesamiento añada masa a un solo punto. ¿Cuánta masa? Depende de cuántos puntos convectivos haya a su alrededor, de la distancia a la que estén y del tiempo que lleve cada uno convectivo. </p>
+<p>Algo así como:</p>
+<pre><code class="language-plaintext">Para cada vecino
+	¿Este vecino es convectivo? entonces
+		¿A qué distancia está?
+		¿Durante cuánto tiempo ha estado convectando?
+		add_mass_to_myself&#40;distancia, tiempo&#41;
+	end
+fin</code></pre>
+<p>En julia:</p>
+<pre><code class="language-julia">function heat_at_point&#40;i,j,k,current_time,τc,isconvecting,convection_triggered_time,numelements_to_traverse, heating_stencil&#41;
+    forcing &#61; 0.0
+    nn &#61; -numelements_to_traverse
+    np &#61; numelements_to_traverse
+    for neigh_j in nn:np
+        jinner &#61; j &#43; neigh_j
+        for neigh_i in nn:np
+            iinner &#61; i &#43; neigh_i
+             if isconvecting&#91;iinner , jinner&#93;
+                 forcing &#61; forcing - heat&#40;current_time,convection_triggered_time&#91;iinner,jinner&#93;,τc,heating_stencil&#91;neigh_i,neigh_j&#93;&#41;
+             end
+        end
+    end 
+    return forcing
+end</code></pre>
+<h3 id="implementación_para_la_gpu">Implementación para la GPU</h3>
+<p>Ahora. Aquí es donde ocurre la magia. Algo bueno de Oceananigans.jl es que tiene la mayor parte de la infraestructura lista para ayudarte a introducir algunos forzamientos en los campos del modelo. Este forzamiento se puede ejecutar en cualquier arquitectura que hayas elegido &#40;GPU o CPU&#41;. En este caso nuestra función <code>heat_at_point</code> es lo suficientemente genérica como para que Oceananigans.jl pueda trabajar con ella.</p>
+<p>Sin embargo, como Oceananigans.jl no gestiona nuestras matrices <code>isconvecting</code> y <code>convection_triggered_time</code> necesitamos escribir una función para actualizarlas utilizando la GPU. Afortunadamente, <code>CUDA.jl</code> es otra librería que expone la mayor parte de la funcionalidad de cuda &#40;el conjunto de herramientas para ejecutar código de propósito general en una GPUS Nvidia&#41; desde julia. Haciendo sólo unos mínimos cambios, nuestra nueva función tiene el siguiente aspecto:</p>
+<pre><code class="language-julia">function update_convective_events_gpu&#33;&#40;isconvecting,convection_triggered_time,h,t,τ_convec,h_threshold,Nx,Ny&#41;    index_x &#61; &#40;blockIdx&#40;&#41;.x - 1&#41; * blockDim&#40;&#41;.x &#43; threadIdx&#40;&#41;.x
+    stride_x &#61; gridDim&#40;&#41;.x * blockDim&#40;&#41;.x    index_y &#61; &#40;blockIdx&#40;&#41;.y - 1&#41; * blockDim&#40;&#41;.y &#43; threadIdx&#40;&#41;.y
+    stride_y &#61; gridDim&#40;&#41;.y * blockDim&#40;&#41;.y    
+    for i in index_x:stride_x:Nx
+        for j in index_y:stride_y:Ny
+            time_convecting &#61; t - convection_triggered_time&#91;i,j&#93;
+            needs_to_convect_by_time &#61; isconvecting&#91;i,j&#93; &amp;&amp; &#40;time_convecting &lt; τ_convec&#41; 
+            needs_to_convect_by_height &#61; h&#91;i,j&#93; &gt;&#61; h_threshold
+            will_start_convecting &#61; needs_to_convect_by_height &amp;&amp; iszero&#40;needs_to_convect_by_time&#41; 
+            isconvecting&#91;i,j&#93; &#61; needs_to_convect_by_time || needs_to_convect_by_height 
+            will_start_convecting &amp;&amp; &#40;convection_triggered_time&#91;i,j&#93; &#61; t&#41;
+        end
+    end
+    
+    return nothing
+end</code></pre>
+<p>El único cambio significativo que hemos hecho es en la forma de iterar sobre los campos. En este caso, cada unidad de procesamiento se encargará de sólo un puñado de operaciones por lo que no necesitamos hacer un bucle sobre todos los elementos del arreglo. Este núcleo se pasará a cada unidad de procesamiento.</p>
+<p>Esto da una velocidad considerable para ejecutar simulaciones como las mostradas al principio. </p>
+<p>Con julia y Oceananigans.jl, el código es tan reutilizable y versátil, que puedes dedicar más tiempo a explorar tus simulaciones que a escribirlas. Y además, ¡disfrutas de programar&#33;</p>
+<p>Puedes ver la implementación completa de la parametrización convectiva en <a href="https://github.com/aramirezreyes/RamirezReyes_ShallowWaterInFPlane/commit/8834855f91e7d76364f7e553a258ae4fc2daa08f">aquí</a></p>
+<p>Referencias: </p>
+<ul>
+<li><p>Yang and Ingersoll &#40;2013&#41; <a href="https://arxiv.org/abs/1210.5533">Triggered convection, gravity waves, and the MJO: A shallow water model</a></p>
+</li>
+<li><p>The julia language &#40;https://www.julialang.org&#41;</p>
+</li>
+<li><p>Oceananigans.jl &#40;https://github.com/CliMA/Oceananigans.jl&#41;</p>
+</li>
+<li><p>CUDA.jl &#40;https://github.com/JuliaGPU/CUDA.jl&#41;</p>
+</li>
+</ul>
+ ]]>
+  </content:encoded>
     
   <pubDate>Fri, 12 Aug 2022 00:00:00 +0000</pubDate>  
   
@@ -163,6 +472,143 @@
   <description>
     <![CDATA[  Implementing a GPU-capable convective parameterization on Oceananigans.jl  ]]>
   </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<p>In this post I share my experience about how easy is it to add GPU-capable pieces of software to a fluid dynamics software in the Julia programming language with the help of CUDA.jl and Oceananigans.jl. All the code shown in this blog post can be found <a href="https://github.com/aramirezreyes/RamirezReyes_ShallowWaterInFPlane/commit/8834855f91e7d76364f7e553a258ae4fc2daa08f">here</a></p>
+<p><img src="https://aramirezreyes.github.io/assets/img/tcs_shallow_water.png" alt="Tropical Cyclones in a Shallow Water model with a convective parameterization" /></p>
+<p><a href="https://github.com/CliMA/Oceananigans.jl">Oceananigans.jl</a> is described as &quot;A Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs. It developed as a part of the <a href="https://clima.caltech.edu">Climate Modelling Alliance</a>. It really delivers what it promises, as running one of the example simulations on GPUs &#40;Graphics Processing Units&#41; is just as easy as changing one line in a script to read &quot;GPU&quot; instead of &quot;CPU&quot;.</p>
+<p>One of my favorite things about the julia language is that the distance between a &quot;user&quot; and a &quot;developer&quot; is much smaller than in other high-level languages. This means that if you are able to write a script to run a simulation using another person&#39;s package, you have almost all the skills needed to write fast code that performs as well as writing code in the C language &#40;the golden standard&#41; and that looks similar to the implementation of most functions available in the language. </p>
+<p>Here, I show how working with Oceananigans.jl is a fantastic experience, and that extending its capabilities to work on a GPU is almost as easy as doing it for CPU.</p>
+<p>What I want to do is to extend the Shallow Water model in Oceananigans, and implement a representation of convection. If you are not interested in details of this model, you can skip the next section and go straight to the Implementation.</p>
+<h2 id="the_model">The model</h2>
+<p>The model we are implementing is that in <a href="https://arxiv.org/abs/1210.5533">Yang 2013</a>. The full set of equations that we will solve is:</p>
+<a id="swsystem" class="anchor"></a>\[\begin{aligned}
+  \frac{\partial u}{\partial t} + u\frac{\partial u}{\partial x} + v\frac{\partial u}{\partial y} -fv & = -g \frac{\partial h}{\partial x} -\frac{u}{\tau_d} \\
+  \frac{\partial v}{\partial t} + u\frac{\partial v}{\partial x} + v\frac{\partial v}{\partial y} + fu & = -g \frac{\partial h}{\partial y} -\frac{v}{\tau_d} \\
+  \frac{\partial h}{\partial t} + \nabla \cdot (\mathbf{u}h) & = Q(x,y,t) -\frac{h - h_0}{\tau_d}  + F_{rs},
+\end{aligned}\]
+<p>These are the well-known <a href="https://en.wikipedia.org/wiki/Shallow_water_equations">shallow water equations</a> that are already solved by the Shallow Water model in Oceananigans.jl. We added some damping in all the fields to be consistent with other studies, and  a forcing to the height field. This is our convective parameterization that adds &quot;mass&quot; to the h field in the following way:</p>
+\[\begin{aligned}
+  Q(x,y,t) & = \begin{cases}
+    -\frac{q}{r_c \tau_c} \left [ 1 - \left ( \frac{\Delta t - \tau_c/2}{\tau_c/2} \right )^2 \right ] \left ( 1 - \frac{r^2}{r_c^2} \right ) & \textrm{when a convective event is active}\\
+    0,& \textrm{otherwise},
+    \end{cases}
+\end{aligned}\]
+<p>where \(q\), \(t_c\) and \(r_c\) are the magnitude, radius and duration of convective events, \(\Delta t\) is the time that has passed since the convective event started and \(r\) is the distance from the point in which a convective event was triggered. Each convective event is triggered when the mass of the system exceeds certain threshold, representing a mass sink. This parameterization is interesting because it can reproduce some forms of organized convection like the <a href="https://en.wikipedia.org/wiki/Madden&#37;E2&#37;80&#37;93Julian_oscillation">Madden-Julian oscillation</a> which affects the weather in a good portion of the globe and that continues to puzzle scientists. We want to use this to study how hurricanes form and intensify.</p>
+<h2 id="the_implementation">The implementation</h2>
+<h3 id="implementation_attempt_1">Implementation attempt 1</h3>
+<p>Let&#39;s think about only one point in the grid. Our roadmap is:</p>
+<ol>
+<li><p>Check if this point &#40;i,j&#41; meets the conditions to inject mass.</p>
+</li>
+<li><p>If it is convecting, go through its sorroundings, adding mass to each neighbohr.</p>
+</li>
+</ol>
+<h3 id="parallel_programming_requires_to_think_things_differently_or_avoiding_a_race_condition">Parallel programming requires to think things differently &#40;or avoiding a race condition&#41;</h3>
+<p>While the previous roadmap seems reasonable, it has a limitation: it cannot easily be paralellized. Imagine one point &#40;A&#41; that falls between two convective events &#40;C1 and C2&#41;. The paralellization strategy would be that each different processing unit &#40;could be each core of a CPU/GPU or each task&#41; would take care of one convective event. When adding mass, each convective event will read the original value stored in A and add its own share of mass. This can happen in two ways:</p>
+<ol>
+<li><p>C1 reads the intial value of A and adds mass to it. C2 reads the updated value and adds mass to it. Success&#33;</p>
+</li>
+<li><p>C1 and C2 read the original value of A and they both add mass to it. Then they update with their own new value at the same time. Error&#33; The final value does not contain the mass from both convective events, but only from the latest that wrote its updated value. <strong>This is called a race condition</strong>. </p>
+</li>
+</ol>
+<p>The problem will get worse if we have more than two convective events adding mass at the same time. We need to rethink the strategy.</p>
+<h3 id="implementation_attempt_2">Implementation attempt 2</h3>
+<p>If we expect to parallelize the problem, we need another strategy. Here is a second proposal. </p>
+<p>Let&#39;s think again about one point &#40;i,j&#41; in the grid.</p>
+<ol>
+<li><p>Go through its sorroundings.</p>
+</li>
+<li><p>If any neighbohring point is convecting, add mass to &#40;i,j&#41;.</p>
+</li>
+</ol>
+<p>The difference is subtle, but if we paralellize the second proposal, no race condition exists, as each point in the &quot;mass&quot; array would only be written by one processing unit at each timestep. We will go with this one. This can be called an &quot;embarassingly parallel&quot; problem because each processing unit can do its own task without worrying about exchanging information with the others. This something GPUs are very good at and this feature motivates the rest of the work.</p>
+<h3 id="cpu_implementation">CPU implementation</h3>
+<p>To implement our convective parameterization, we will need two auxiliary arrays. One will store a boolean condition to indicate if each point is convecting. The other will store the time at which each point started convecting the last time. Lets called them <code>isconvecting</code> and <code>convection_triggered_time</code>. These two will have the same size as the <code>h</code> field and other fields in the domain. Now, we need a function that, at each time step, evaluates the conditions at each point of the domain and decides is the convective parameterization must act. Now we want that each time step, these two arrays are updated with current information about what points should be convecting.</p>
+<pre><code class="language-plaintext">For each point in the domain
+	Compute the time it has been convecting
+	Has this point been convecting less than intended? or
+	Is this point below the convective threshold? or
+	Is this point a new convecting point?
+	If any of these three conditions is true
+		update an array to indicate that this point is convecting and indicate when it started
+	end
+end</code></pre>
+<p>Which in julia looks like this</p>
+<pre><code class="language-julia">function update_convective_events_cpu&#33;&#40;isconvecting,convection_triggered_time,h,t,τ_convec,h_threshold&#41;
+	for ind in eachindex&#40;h&#41;
+		time_convecting &#61; t - convection_triggered_time&#91;ind&#93;
+		needs_to_convect_by_time &#61; isconvecting&#91;ind&#93; * &#40;time_convecting &lt; τ_convec&#41; #has been convecting less than τ_c?
+		needs_to_convect_by_height &#61; h&#91;ind&#93; &gt;&#61; h_threshold
+		will_start_convecting &#61; needs_to_convect_by_height * iszero&#40;needs_to_convect_by_time&#41; #time needs be updated?
+		needs_to_convect &#61; needs_to_convect_by_time | needs_to_convect_by_height
+		isconvecting&#91;ind&#93; &#61; needs_to_convect
+		convection_triggered_time&#91;ind&#93; &#61; ifelse&#40;will_start_convecting, t, convection_triggered_time&#91;ind&#93;&#41;
+	end
+    return nothing
+end</code></pre>
+<p>Now, we want each processing unit to add mass to only one point. How much mass? This depends on how many convecting points are around it, how far they are, and for how long each one has been convecting. </p>
+<p>Something like:</p>
+<pre><code class="language-plaintext">For each neighbor
+	Is this neighbor convecting? then
+		How far is this?
+		For how long has it been convecting?
+		add_mass_to_myself&#40;distance, time&#41;
+	end
+end</code></pre>
+<p>Which in julia looks something like this:</p>
+<pre><code class="language-julia">function heat_at_point&#40;i,j,k,current_time,τc,isconvecting,convection_triggered_time,numelements_to_traverse, heating_stencil&#41;
+    forcing &#61; 0.0
+    nn &#61; -numelements_to_traverse
+    np &#61; numelements_to_traverse
+    for neigh_j in nn:np
+        jinner &#61; j &#43; neigh_j
+        for neigh_i in nn:np
+            iinner &#61; i &#43; neigh_i
+             if isconvecting&#91;iinner , jinner&#93;
+                 forcing &#61; forcing - heat&#40;current_time,convection_triggered_time&#91;iinner,jinner&#93;,τc,heating_stencil&#91;neigh_i,neigh_j&#93;&#41;
+             end
+        end
+    end 
+    return forcing
+end</code></pre>
+<h3 id="gpu_implementation">GPU implementation</h3>
+<p>Now. This is where the magic happens. Something great about Oceananigans.jl is that is has most of the infraestructure ready to help you plug in some forcing to the model fields. This forcing can then be run on whatever architecture you have chosen &#40;GPU or CPU&#41;. In this case our <code>heat_at_point</code> function is generic enough that Oceananigans.jl can work with it.</p>
+<p>However, because Oceananigans.jl does not manage our <code>isconvecting</code> and <code>convection_triggered_time</code> arrays we need to write a function to update them using the GPU. Fortunately, <code>CUDA.jl</code> is another library that exposes most of the functionality of cuda &#40;the set of tools to run general purpose code in a Nvidia GPUS&#41; from julia. Doing just minimal changes, our new function looks like this:</p>
+<pre><code class="language-julia">function update_convective_events_gpu&#33;&#40;isconvecting,convection_triggered_time,h,t,τ_convec,h_threshold,Nx,Ny&#41;    index_x &#61; &#40;blockIdx&#40;&#41;.x - 1&#41; * blockDim&#40;&#41;.x &#43; threadIdx&#40;&#41;.x
+    stride_x &#61; gridDim&#40;&#41;.x * blockDim&#40;&#41;.x    index_y &#61; &#40;blockIdx&#40;&#41;.y - 1&#41; * blockDim&#40;&#41;.y &#43; threadIdx&#40;&#41;.y
+    stride_y &#61; gridDim&#40;&#41;.y * blockDim&#40;&#41;.y    
+    for i in index_x:stride_x:Nx
+        for j in index_y:stride_y:Ny
+            time_convecting &#61; t - convection_triggered_time&#91;i,j&#93;
+            needs_to_convect_by_time &#61; isconvecting&#91;i,j&#93; &amp;&amp; &#40;time_convecting &lt; τ_convec&#41; 
+            needs_to_convect_by_height &#61; h&#91;i,j&#93; &gt;&#61; h_threshold
+            will_start_convecting &#61; needs_to_convect_by_height &amp;&amp; iszero&#40;needs_to_convect_by_time&#41; 
+            isconvecting&#91;i,j&#93; &#61; needs_to_convect_by_time || needs_to_convect_by_height 
+            will_start_convecting &amp;&amp; &#40;convection_triggered_time&#91;i,j&#93; &#61; t&#41;
+        end
+    end
+    
+    return nothing
+end</code></pre>
+<p>The only significant change that we did is in the way we iterate over the fields. In this case, each processing unit will be in charge of only a handful of operations so we don&#39;t need to make a loop over all of the element in the array. This kernel will be passed to each processing unit.</p>
+<p>This gives a considerable speedup to run simulations like those shown in the beginning. </p>
+<p>With julia and Oceananigans.jl, the code is so reusable and versatile, that you can devote more time to explore your simulations than to writing them. And you also enjoy the writing&#33;</p>
+<p>You can see the full implementation of the convective parameterization in  <a href="https://github.com/aramirezreyes/RamirezReyes_ShallowWaterInFPlane/commit/8834855f91e7d76364f7e553a258ae4fc2daa08f">here</a></p>
+<p>Resources: </p>
+<ul>
+<li><p>Yang and Ingersoll &#40;2013&#41; <a href="https://arxiv.org/abs/1210.5533">Triggered convection, gravity waves, and the MJO: A shallow water model</a></p>
+</li>
+<li><p>The julia language &#40;https://www.julialang.org&#41;</p>
+</li>
+<li><p>Oceananigans.jl &#40;https://github.com/CliMA/Oceananigans.jl&#41;</p>
+</li>
+<li><p>CUDA.jl &#40;https://github.com/JuliaGPU/CUDA.jl&#41;</p>
+</li>
+</ul>
+ ]]>
+  </content:encoded>
     
   <pubDate>Fri, 12 Aug 2022 00:00:00 +0000</pubDate>  
   
@@ -182,6 +628,15 @@
   <description>
     <![CDATA[  Knee deep in the big muddy: When the pursuit of a PhD feels like owning an old car  ]]>
   </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<p>Wikipedia speaks of <a href="https://en.wikipedia.org/wiki/Escalation_of_commitment">escalation commitment</a> as an irrational behavior in which a person or group continues with a course of action based on the effort already expended, or already invested, and without considering that future costs are disadvantageous.</p>
+<p>The typical example is the person who owns an old car, which fails more times than it is useful. After investing a good amount in repairs, it is possible that at the next failure we will want to invest again in repairs, because we have already spent. Besides, maybe this time the old car will hold up.</p>
+<p>In my very personal experience, the PhD pursuit has taken the form of the old car. Investments increase over time. Some of the biggest are the commitment I made to the funding agency, the effort I have demanded from my family, a disadvantageous visa that will prevent me from seeking a job in the same country of study, and the sweat and tears it has taken me to move forward to pass exams, become a candidate, and publish peer-reviewed literature.</p>
+<p>There is always the possibility of selling the old car or taking it to the crusher. But... what if this next investment is now worth it?</p>
+ ]]>
+  </content:encoded>
     
   <pubDate>Tue, 02 Aug 2022 00:00:00 +0000</pubDate>  
   
@@ -201,6 +656,15 @@
   <description>
     <![CDATA[  Enterrado en el barro: cuando perseguir un doctorado se siente como mantener un auto viejo  ]]>
   </description>  
+  
+  <content:encoded>
+    <![CDATA[  
+<p>Wikipedia habla del <a href="https://es.wikipedia.org/wiki/Aumento_del_compromiso">aumento del compromiso</a> como un comportamiento irracional en el que una persona o grupo continúa con una ruta de acción basándose en el esfuerzo ya realizado, o en lo ya invertido y sin considerar que los costos futuros son desventajosos.</p>
+<p>El ejemplo típico es la persona que posee un auto viejo, que falla más veces de las que sirve. Después de invertir una buena cantidad en reparaciones es posible que a la siguiente falla queramos volver a invertir en reparaciones, pues ya gastamos. Además, quizás esta vez el carro viejo sí aguante.</p>
+<p>En mi muy personal experiencia, el doctorado toma la forma del auto viejo. Las inversiones incrementan con el tiempo. Algunas de las más grandes son el compromiso que adquirí con la agencia financiadora, el esfuerzo que he exigido de mi familia, una visa desventajosa que me impedirá buscar un empleo en el mismo país donde estudia y el sudor y lágrimas que me ha costado avanzar para aprobar exámenes, volverme candidato, y publicar literatura revisada por pares.</p>
+<p>Siempre está la posibilidad de vender el auto viejo o llevarlo a la trituradora. Pero... ¿y si con esta siguiente inversión ahora sí vale la pena?</p>
+ ]]>
+  </content:encoded>
     
   <pubDate>Tue, 02 Aug 2022 00:00:00 +0000</pubDate>  
   
