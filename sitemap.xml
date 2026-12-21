@@ -26,6 +26,12 @@
     <priority>0.5</priority>
 </url>
 <url>
+    <loc>https://aramirezreyes.github.io/news/2026/12_2026_llm_vienen_por_lo_bonito/index.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
     <loc>https://aramirezreyes.github.io/posts_en/2022/cuda_forcing_oceananigans/index.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -69,6 +75,12 @@
 </url>
 <url>
     <loc>https://aramirezreyes.github.io/research/index.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+</url>
+<url>
+    <loc>https://aramirezreyes.github.io/posts/2026/la_ia_viene_por_todo_lo_que_me_hace_feliz/index.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
