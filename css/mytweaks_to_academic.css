@@ -132,3 +132,8 @@ p {
 .stream-meta.article-metadata {
   margin-bottom: 0;
 }
+
+p-news {
+    margin-bottom:1rem;
+    margin-top:0.0rem;
+}
