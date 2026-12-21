@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:media="http://search.yahoo.com/mrss/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:georss="http://www.georss.org/georss">
+
+  <channel>
+    <title>
+      <![CDATA[  Hurricanes, open science and julia language  ]]>
+    </title>
+    <link> https://aramirezreyes.github.io/ </link>
+    <description>
+      <![CDATA[  Personal website of Argel Ramíirez Reyes  ]]>
+    </description>
+    <atom:link
+      href="https://aramirezreyes.github.io/feed.xml"
+      rel="self"
+      type="application/rss+xml" />
+
+
+<item>
+  <title>
+    <![CDATA[  Implementing a GPU-capable convective parameterization on Oceananigans.jl  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts_en/2022/cuda_forcing_oceananigans/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts_en/2022/cuda_forcing_oceananigans/index.html </guid>
+  <description>
+    <![CDATA[  Implementing a GPU-capable convective parameterization on Oceananigans.jl  ]]>
+  </description>  
+    
+  <pubDate>Fri, 12 Aug 2022 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+</channel></rss>

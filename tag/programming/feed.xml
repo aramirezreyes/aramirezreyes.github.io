@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:media="http://search.yahoo.com/mrss/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:georss="http://www.georss.org/georss">
+
+  <channel>
+    <title>
+      <![CDATA[  Hurricanes, open science and julia language  ]]>
+    </title>
+    <link> https://aramirezreyes.github.io/ </link>
+    <description>
+      <![CDATA[  Personal website of Argel Ramíirez Reyes  ]]>
+    </description>
+    <atom:link
+      href="https://aramirezreyes.github.io/feed.xml"
+      rel="self"
+      type="application/rss+xml" />
+
+
+<item>
+  <title>
+    <![CDATA[  Los chatbots vienen por todo lo que me hace feliz  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts/2026/la_ia_viene_por_todo_lo_que_me_hace_feliz/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts/2026/la_ia_viene_por_todo_lo_que_me_hace_feliz/index.html </guid>
+  <description>
+    <![CDATA[  Los chatbots vienen por todo lo que me hace feliz  ]]>
+  </description>  
+    
+  <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  How reproducible is an renv environment, really?  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts_en/2026/how_reproducible_renv_really/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts_en/2026/how_reproducible_renv_really/index.html </guid>
+  <description>
+    <![CDATA[  How reproducible is an renv environment, really?  ]]>
+  </description>  
+    
+  <pubDate>Fri, 30 Jan 2026 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+</channel></rss>

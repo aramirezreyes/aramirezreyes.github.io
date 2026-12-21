@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:media="http://search.yahoo.com/mrss/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:georss="http://www.georss.org/georss">
+
+  <channel>
+    <title>
+      <![CDATA[  Hurricanes, open science and julia language  ]]>
+    </title>
+    <link> https://aramirezreyes.github.io/ </link>
+    <description>
+      <![CDATA[  Personal website of Argel Ramíirez Reyes  ]]>
+    </description>
+    <atom:link
+      href="https://aramirezreyes.github.io/feed.xml"
+      rel="self"
+      type="application/rss+xml" />
+
+
+<item>
+  <title>
+    <![CDATA[  Los chatbots vienen por todo lo que me hace feliz  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts/2026/la_ia_viene_por_todo_lo_que_me_hace_feliz/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts/2026/la_ia_viene_por_todo_lo_que_me_hace_feliz/index.html </guid>
+  <description>
+    <![CDATA[  Los chatbots vienen por todo lo que me hace feliz  ]]>
+  </description>  
+    
+  <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  How reproducible is an renv environment, really?  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts_en/2026/how_reproducible_renv_really/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts_en/2026/how_reproducible_renv_really/index.html </guid>
+  <description>
+    <![CDATA[  How reproducible is an renv environment, really?  ]]>
+  </description>  
+    
+  <pubDate>Fri, 30 Jan 2026 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  La gran incertidumbre para la siguiente temporada de huracanes  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts/2025/huracanes_2025_la_gran_incertidumbre/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts/2025/huracanes_2025_la_gran_incertidumbre/index.html </guid>
+  <description>
+    <![CDATA[  La gran incertidumbre para la siguiente temporada de huracanes  ]]>
+  </description>  
+    
+  <pubDate>Tue, 06 May 2025 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  Las lluvias en Chalco no explican el desastre  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts/2024/lluvias_atipicas_pretexto/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts/2024/lluvias_atipicas_pretexto/index.html </guid>
+  <description>
+    <![CDATA[  Las lluvias en Chalco no explican el desastre  ]]>
+  </description>  
+    
+  <pubDate>Sun, 01 Sep 2024 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  ¿Es necesaria una categoría 6 para huracanes?  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts/2024/cat_seis_huracanes/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts/2024/cat_seis_huracanes/index.html </guid>
+  <description>
+    <![CDATA[  ¿Es necesaria una categoría 6 para huracanes?  ]]>
+  </description>  
+    
+  <pubDate>Thu, 18 Jan 2024 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  Is a sixth category for hurricanes necessary?  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts_en/2024/cat_six_hurricanes/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts_en/2024/cat_six_hurricanes/index.html </guid>
+  <description>
+    <![CDATA[  Is a sixth category for hurricanes necessary?  ]]>
+  </description>  
+    
+  <pubDate>Thu, 18 Jan 2024 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  Implementando una parameterización convectiva para la GPU usando Oceananigans.jl  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts/2022/cuda_forzamiento/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts/2022/cuda_forzamiento/index.html </guid>
+  <description>
+    <![CDATA[  Implementando una parameterización convectiva para la GPU usando Oceananigans.jl  ]]>
+  </description>  
+    
+  <pubDate>Fri, 12 Aug 2022 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  Implementing a GPU-capable convective parameterization on Oceananigans.jl  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts_en/2022/cuda_forcing_oceananigans/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts_en/2022/cuda_forcing_oceananigans/index.html </guid>
+  <description>
+    <![CDATA[  Implementing a GPU-capable convective parameterization on Oceananigans.jl  ]]>
+  </description>  
+    
+  <pubDate>Fri, 12 Aug 2022 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  Knee deep in the big muddy: When the pursuit of a PhD feels like owning an old car  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts_en/2022/sunken_costs_phd/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts_en/2022/sunken_costs_phd/index.html </guid>
+  <description>
+    <![CDATA[  Knee deep in the big muddy: When the pursuit of a PhD feels like owning an old car  ]]>
+  </description>  
+    
+  <pubDate>Tue, 02 Aug 2022 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
+    <![CDATA[  Enterrado en el barro: cuando perseguir un doctorado se siente como mantener un auto viejo  ]]>
+  </title>
+  <link> https://aramirezreyes.github.io/posts/2022/costos_perdidos_phd/index.html </link>
+  <guid> https://aramirezreyes.github.io/posts/2022/costos_perdidos_phd/index.html </guid>
+  <description>
+    <![CDATA[  Enterrado en el barro: cuando perseguir un doctorado se siente como mantener un auto viejo  ]]>
+  </description>  
+    
+  <pubDate>Tue, 02 Aug 2022 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Argel Ramírez Reyes</atom:name>
+  </atom:author>
+        
+</item>
+</channel></rss>
