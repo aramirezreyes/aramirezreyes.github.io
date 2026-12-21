@@ -26,8 +26,8 @@ end
 
 @lx imglink(src; class="", alt="", link="") = html("""
 <a href="$link">
-<img class="$class" src="$src" alt="$alt">
-<p> "$alt" </p>
+<img style="max-height: 450px; max-width: 450px; display: block; margin: 0 auto;" class="$class" src="$src" alt="$alt">
+<p style="font-size: 0.7rem; max-width: 450px; display: block; margin: 0 auto;"> "$alt" </p>
 </a>
 """)
 
