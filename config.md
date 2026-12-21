@@ -19,9 +19,11 @@ hasmermaid = false
 # - `"posts"`: posts/name-of-post.md
 dateformat = "year"
 # RSS setup
+generate_rss = true
 website_title = "Hurricanes, open science and julia language"
-website_descr = "Personal website of Argel Ramíirez Reyes"
+website_descr = "Personal website of Argel Ramírez Reyes"
 website_url   = "https://aramirezreyes.github.io/"
+rss_full_content = true
 +++
 
 \newcommand{\callout}[1]{~~~<div class="alert alert-note"><div>~~~#1~~~</div></div>~~~}
