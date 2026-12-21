@@ -4,6 +4,8 @@ title = "Is a sixth category for hurricanes necessary?"
 showall = true
 category = "hurricanes"
 tags = ["hurricanes", "risk", "climate"]
+rss = title
+rss_pubdate = pubdate
 +++
 
 Appeared in [Planeteando (spanish)](https://planeteando.org/2024/02/19/es-necesaria-una-categoria-6-para-huracanes/)

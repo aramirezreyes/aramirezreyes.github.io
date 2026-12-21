@@ -4,6 +4,8 @@ title = "Las lluvias en Chalco no explican el desastre"
 showall = true
 category = "riesgos climaticos"
 tags = ["riesgo", "clima", "Otis", "Chalco", "Tula"]
+rss = title
+rss_pubdate = pubdate
 +++
 
 Apareció en [nexos](https://redaccion.nexos.com.mx/las-lluvias-en-chalco-no-explican-el-desastre/)

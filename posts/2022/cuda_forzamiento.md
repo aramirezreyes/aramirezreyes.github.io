@@ -4,6 +4,8 @@ title = "Implementando una parameterización convectiva para la GPU usando Ocean
 showall = true
 category = "code"
 tags = ["CUDA", "julia","conveccion"]
+rss = title
+rss_pubdate = pubdate
 +++
 
 

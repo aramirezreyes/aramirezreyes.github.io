@@ -5,6 +5,8 @@ title = "How reproducible is an renv environment, really?"
 showall = true
 category = "programming"
 tags = ["programming", "reproducibility"]
+rss = title
+rss_pubdate = pubdate
 +++
 
 Modern programming languages provide environment managers to support reproducibility.

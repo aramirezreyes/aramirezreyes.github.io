@@ -5,6 +5,8 @@ title = "Los chatbots vienen por todo lo que me hace feliz"
 showall = true
 category = "technology"
 tags = ["programming", "reproducibility"]
+rss = title
+rss_pubdate = pubdate
 +++
 
 Esta es una opinión pesimista.

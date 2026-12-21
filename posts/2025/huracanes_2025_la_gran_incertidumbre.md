@@ -4,6 +4,8 @@ title = "La gran incertidumbre para la siguiente temporada de huracanes"
 showall = true
 category = "riesgos climaticos"
 tags = ["riesgo", "clima", "Otis", "Huracan", "Trump"]
+rss = title
+rss_pubdate = pubdate
 +++
 
 La temporada de huracanes en México está a menos de un mes de distancia y es tiempo de repasar qué tan bien preparados estamos como sociedad para enfrentar estos fenómenos y su potencial catastrófico. Entre los factores a considerar están el nivel de actividad de la temporada (cosa difícil de estimar con precisión), la preparación de la población, y qué tan afiladas están las herramientas institucionales de nuestro país (y las de Estados Unidos) para enfrentarlos. Este año, me parece que la última variable es especialmente incierta, pues las instituciones estadounidenses que vigilan la tierra y que son importantes para México están bajo ataque por el gobierno del presidente Donald Trump.

@@ -2,6 +2,8 @@
 pubdate = Date("2022-08-02")
 title = "Knee deep in the big muddy: When the pursuit of a PhD feels like owning an old car"
 showall = true
+rss = title
+rss_pubdate = pubdate
 +++
 
 Wikipedia speaks of [escalation commitment](https://en.wikipedia.org/wiki/Escalation_of_commitment) as an irrational behavior in which a person or group continues with a course of action based on the effort already expended, or already invested, and without considering that future costs are disadvantageous.

@@ -4,6 +4,8 @@ title = "¿Es necesaria una categoría 6 para huracanes?"
 showall = true
 category = "hurricanes"
 tags = ["huracanes", "riesgo", "clima"]
+rss = title
+rss_pubdate = pubdate
 +++
 
 Apareció en [Planeteando](https://planeteando.org/2024/02/19/es-necesaria-una-categoria-6-para-huracanes/)

@@ -19,7 +19,7 @@ hasmermaid = false
 # - `"posts"`: posts/name-of-post.md
 dateformat = "year"
 # RSS setup
-website_title = "Hurricanes, open science and julia language!"
+website_title = "Hurricanes, open science and julia language"
 website_descr = "Personal website of Argel Ramíirez Reyes"
 website_url   = "https://aramirezreyes.github.io/"
 +++

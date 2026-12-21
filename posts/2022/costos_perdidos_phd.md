@@ -2,6 +2,8 @@
 pubdate = Date("2022-08-02")
 title = "Enterrado en el barro: cuando perseguir un doctorado se siente como mantener un auto viejo"
 showall = true
+rss = title
+rss_pubdate = pubdate
 +++
 
 Wikipedia habla del [aumento del compromiso](https://es.wikipedia.org/wiki/Aumento_del_compromiso) como un comportamiento irracional en el que una persona o grupo continúa con una ruta de acción basándose en el esfuerzo ya realizado, o en lo ya invertido y sin considerar que los costos futuros son desventajosos.
