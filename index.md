@@ -55,7 +55,7 @@ I also take photographs from time to time.
 @@col-12,col-lg-12,news
 
  \
-\sectionheading{"News", class="col-md-12"}
+<!--\sectionheading{"News", class="col-md-12"} -->
 {{recentnews 3}}
 @@
 \end{section}
