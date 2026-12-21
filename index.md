@@ -45,18 +45,5 @@ I also take photographs from time to time.
 \imglink{"/assets/img/vortices-distrail.jpeg", alt="Love is in the air. (Vortices on a distrail). November 2026.", link="https://the.fotoapp.co/hurakandinsky"}
 @@ <!-- end of column -->
 \end{section}
-<!-- --------------
-     SKILLS SECTION
-     -------------- -->
-
-<!-- \begin{section}{name="skills", class="wg-featurette", rowclass="featurette"} -->
-
-<!-- \sectionheading{"Favorite tools", class="col-md-12"} -->
-
-<!-- \skill{"Julia", img="/assets/img/julia-dots-colors.svg"} -->
-<!-- \skill{"Emacs", img="/assets/img/emacsicon.png"} -->
-<!-- \skill{"Photography", fa="camera-retro"} -->
-
-<!-- \end{section} -->
 
 
