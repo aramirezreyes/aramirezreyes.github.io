@@ -24,6 +24,13 @@ end
 # Insert an image with given class, alt, src
 @lx img(src; class="", alt="") = html("""<img class="$class" src="$src" alt="$alt">""")
 
+@lx imglink(src; class="", alt="", link="") = html("""
+<a href="$link">
+<img class="$class" src="$src" alt="$alt">
+<p> "$alt" </p>
+</a>
+""")
+
 # ---------------------------------------- #
 # Academic blocks // Landing page elements #
 # ---------------------------------------- #

@@ -24,7 +24,6 @@
 
 <!-- LEFT COLUMN -->
 @@col-12,col-lg-8
-
 \begin{biography}{}
 I am a tropical cyclone researcher an open source software enthusiast and an open science enthusiast. I am interested in the processes that create tropical cyclones, how they are changing with climate, and how they interact with society to create risk. Apart from tropical cyclones and other hydro-meteorological phenomena, I enjoy thinking about supercomputing, open science and open software. 
 I also take photographs from time to time.
@@ -33,35 +32,19 @@ I also take photographs from time to time.
 \end{section}
 
 \begin{section}{name="recent news"}
-
-<!-- <\!-- -------------- -->
-<!--      SHORT PUB LIST SECTION -->
-<!--      -------------- -\-> -->
-
-
-<!-- @@col-12,col-lg-6,pubs -->
-<!--  \ -->
-<!-- \sectionheading{"Recent publications", class="col-md-12"} -->
-<!-- {{pub}} -->
-
-<!-- @@ -->
-
-
 <!-- --------------
      NEWS SECTION
      -------------- -->
-
-
-@@col-12,col-lg-12,news
-
- \
+@@col-12,col-lg-8,news
 <!--\sectionheading{"News", class="col-md-12"} -->
 {{recentnews 3}}
 @@
+
+<!-- Photo -->
+@@col-12,col-lg-4
+\imglink{"/assets/img/vortices-distrail.jpeg", alt="Love is in the air. (Vortices on a distrail). November 2026.", link="https://the.fotoapp.co/hurakandinsky"}
+@@ <!-- end of column -->
 \end{section}
-
-
-
 <!-- --------------
      SKILLS SECTION
      -------------- -->
